@@ -134,7 +134,7 @@ function Home({ onQuickView }: { onQuickView: (product: Product) => void }) {
           <div className="hero-note">THE COSMIC DICE TEE <span>·</span> {money(products[0].price)}</div>
         </div>
         <Link to="/product/classic-black-tee" className="hero-visual" aria-label="View the Cosmic Dice tee">
-          <img src="/images/BlackBack.jpg" alt="Tsonga Pride graphic tee, cosmic dice roll design" className="hero-product-image" />
+          <img src={`${import.meta.env.BASE_URL}images/BlackBack.jpg`} alt="Tsonga Pride graphic tee, cosmic dice roll design" className="hero-product-image" />
         </Link>
       </section>
 
