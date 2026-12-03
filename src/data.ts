@@ -15,7 +15,7 @@ export type Product = {
   description: string
 }
 
-const image = (name: string) => `/images/${name}.jpg`
+const image = (name: string) => `${import.meta.env.BASE_URL}images/${name}.jpg`
 
 export const products: Product[] = [
   {
